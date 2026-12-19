@@ -96,7 +96,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.heathrow.com/)
 - [Documentation](https://developer.heathrow.com/apis)
 - [Getting started](https://developer.heathrow.com/how-it-works)
-- [Sign up](https://developer.heathrow.com/signup)
+- [Sign up](https://mediacentre.heathrow.com/press/register)
 - [Changelog](https://developer.heathrow.com/api-changelog)
 - [Blog](https://mediacentre.heathrow.com/)
 - [Terms of service](https://www.heathrow.com/terms-and-conditions)
@@ -104,16 +104,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
 | Contract quality | 0.0 |
 | Contract governance | 4.5 |
-| Operational transparency | 15.8 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 34.2 |
+| Access clarity | 40.4 |
 
 **Agent readiness 2.5** — human-only
 
@@ -138,8 +138,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/heathrow-airport/](https://apis.io/providers/heathrow-airport/).
 
